@@ -1,0 +1,25 @@
+{
+ "status": "datasets_unavailable",
+ "evaluated": false,
+ "message": "Historical evaluation NOT run: required dataset(s) missing or invalid: debt.",
+ "datasets": {
+  "nifty_tri": {
+   "status": "ok",
+   "problems": []
+  },
+  "nifty_valuation": {
+   "status": "ok",
+   "problems": []
+  },
+  "gold": {
+   "status": "ok",
+   "problems": []
+  },
+  "debt": {
+   "status": "missing",
+   "problems": [
+    "no entry in data/provenance.json (import it with tools/ingest_raw.py; for debt supply --debt-file with the Nifty Composite G-Sec Index levels)"
+   ]
+  }
+ }
+}

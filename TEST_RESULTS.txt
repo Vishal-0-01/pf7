@@ -1,0 +1,28 @@
+TEST RESULTS (v4), run on 27 Nov 2026 in the build environment
+Python 3.13.18, numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, Flask 3.1.3, pytest 9.1.1
+Command: pytest tests -q            Outcome: 98 passed, 1 warning in 54 s, 0 failed, 0 skipped
+
+Per file (passed):
+40 tests/test_all.py
+10 tests/test_assets_ingest.py
+5 tests/test_covariance.py
+21 tests/test_datasets_scenario.py
+3 tests/test_import_tool.py
+18 tests/test_montecarlo_app.py
+1 tests/test_verify_tool.py
+
+Headless browser check (tests/e2e_frontend.py, Chromium via Playwright, Chart.js supplied locally):
+  fixture backend (synthetic test data): 12 fund rows, no page or console errors, scenario / hypotheses / Monte Carlo tabs render
+  shipped real data (bundled NAV, no G-Sec levels): 12 fund rows, no errors; scenario and H1/H3 show NOT EVALUATED, H2 shown, Monte Carlo labelled partly assumed
+  unavailable backend: shows DATA UNAVAILABLE, no errors
+
+What the tests cover: NAV preprocessing (no fill, no zero returns, gaps and outliers excluded), identity validation (wrong plan, option, category,
+missing name, code mismatch), failure modes, fund metrics against independent numpy, Ledoit-Wolf covariance and PSD repair, optimiser feasibility over a
+grid of valuations with independent volatility recomputation, infeasible cases return 422, 3-asset assets layer (defensive split against brute force,
+CovModel pickling, cross-block construction), expanding-window valuation statistics without look-ahead, the scenario replayed independently from the
+CSV files, drawdown at every observation, identical dates for all comparators, late-starting debt series, the debt-missing path (unevaluated, not
+fabricated), checksum tamper detection, Monte Carlo reproducibility / moments / independent recursion / correlation, H1 to H3 verdict logic including a
+negative verdict, API endpoints and the cache fingerprint.
+
+Limits of these results: tests use synthetic fixtures to check logic. They do not validate any market result. The historical scenario, H1 and H3 have not
+been run on real data because the G-Sec index levels were not supplied.

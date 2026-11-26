@@ -1,0 +1,666 @@
+{
+  "generated_utc": "2026-11-26T19:51:23Z",
+  "datasets": {
+    "nifty_tri": {
+      "n_obs": 2721,
+      "start": "2014-01-01",
+      "end": "2024-12-31",
+      "duplicate_dates": 0,
+      "null_values": 0,
+      "non_positive_values": 0,
+      "max_gap_days": 6,
+      "n_gaps_over_5_days": 1,
+      "gap_dates_over_5_days": [
+        "2014-10-07"
+      ],
+      "observations_per_year": {
+        "2014": 244,
+        "2015": 248,
+        "2016": 247,
+        "2017": 248,
+        "2018": 246,
+        "2019": 245,
+        "2020": 252,
+        "2021": 248,
+        "2022": 248,
+        "2023": 246,
+        "2024": 249
+      },
+      "weekday_counts_0mon": {
+        "0": 540,
+        "1": 543,
+        "2": 550,
+        "3": 544,
+        "4": 534,
+        "5": 7,
+        "6": 3
+      },
+      "zero_return_days": [
+        "2014-05-14"
+      ],
+      "moves_over_threshold": [
+        {
+          "date": "2020-03-12",
+          "return": -0.08302
+        },
+        {
+          "date": "2020-03-16",
+          "return": -0.07572
+        },
+        {
+          "date": "2020-03-23",
+          "return": -0.12915
+        },
+        {
+          "date": "2020-03-25",
+          "return": 0.06624
+        },
+        {
+          "date": "2020-04-07",
+          "return": 0.08763
+        }
+      ],
+      "threshold_abs_return": 0.06,
+      "per_file": {
+        "nifty_2014.csv": {
+          "rows": 244,
+          "first": "2014-01-01",
+          "last": "2014-12-31",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2015.csv": {
+          "rows": 248,
+          "first": "2015-01-01",
+          "last": "2015-12-31",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2016.csv": {
+          "rows": 247,
+          "first": "2016-01-01",
+          "last": "2016-12-30",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2017.csv": {
+          "rows": 248,
+          "first": "2017-01-02",
+          "last": "2017-12-29",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2018.csv": {
+          "rows": 246,
+          "first": "2018-01-01",
+          "last": "2018-12-31",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2019.csv": {
+          "rows": 245,
+          "first": "2019-01-01",
+          "last": "2019-12-31",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2020.csv": {
+          "rows": 252,
+          "first": "2020-01-01",
+          "last": "2020-12-31",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2021.csv": {
+          "rows": 248,
+          "first": "2021-01-01",
+          "last": "2021-12-31",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2022.csv": {
+          "rows": 248,
+          "first": "2022-01-03",
+          "last": "2022-12-30",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2023.csv": {
+          "rows": 246,
+          "first": "2023-01-02",
+          "last": "2023-12-29",
+          "rows_outside_file_year": 0
+        },
+        "nifty_2024.csv": {
+          "rows": 249,
+          "first": "2024-01-01",
+          "last": "2024-12-31",
+          "rows_outside_file_year": 0
+        }
+      },
+      "consecutive_identical_levels": [
+        "2014-05-14"
+      ],
+      "net_tri_exceeds_tri_days": 0,
+      "column_used": "Total Returns Index (gross TRI). 'Net Total Return Index' is kept out of the study.",
+      "weekend_sessions": [
+        "2014-03-22",
+        "2015-02-28",
+        "2016-10-30",
+        "2019-10-27",
+        "2020-02-01",
+        "2020-11-14",
+        "2023-11-12",
+        "2024-01-20",
+        "2024-03-02",
+        "2024-05-18"
+      ]
+    },
+    "nifty_valuation": {
+      "n_obs": 335,
+      "start": "1999-01-31",
+      "end": "2026-11-26",
+      "month_step_counts": {
+        "1": 334
+      },
+      "null_values": 0,
+      "non_positive_values": 0,
+      "pe_min_max": [
+        11.65,
+        39.65
+      ],
+      "pb_min_max": [
+        2.06,
+        6.39
+      ],
+      "date_convention": "reading for month M is dated at the end of month M (last month: the file's 'as of' date)",
+      "full_sample_mean_sd": {
+        "pe": [
+          20.869522388059703,
+          4.553362422654514
+        ],
+        "pb": [
+          3.5927462686567164,
+          0.7423051840893042
+        ]
+      },
+      "synopsis_constants": {
+        "pe": [
+          22.0,
+          5.0
+        ],
+        "pb": [
+          3.2,
+          0.6
+        ]
+      },
+      "pb_discontinuity_note": "P/B falls from 4.40 (2023-08) to 3.45 (2023-09) while P/E barely moves (22.0 to 22.2); a one-month break of about -0.9 in P/B. It is kept as supplied and flagged: it may reflect a change in the book-value basis by the provider and affects any P/B based signal.",
+      "source_header": [
+        "# NIFTY 50 monthly PE / PB / dividend yield history",
+        "# Source: Downstox, https://downstox.com/nifty-pe/nifty-50",
+        "# Reuse with credit: name Downstox and link to the page above.",
+        "# Data as of: 26 Nov 2026 (NSE's latest published reading for this index)"
+      ]
+    },
+    "gold": {
+      "n_obs": 3536,
+      "start": "2010-05-07",
+      "end": "2026-11-19",
+      "duplicate_dates": 0,
+      "null_values": 0,
+      "non_positive_values": 0,
+      "max_gap_days": 65,
+      "n_gaps_over_5_days": 41,
+      "gap_dates_over_5_days": [
+        "2010-06-01",
+        "2010-06-14",
+        "2010-06-22",
+        "2010-07-01",
+        "2010-07-14",
+        "2010-07-30",
+        "2010-08-13",
+        "2010-08-27",
+        "2010-09-14",
+        "2010-09-21",
+        "2010-09-27",
+        "2010-10-13",
+        "2010-11-09",
+        "2010-11-24",
+        "2011-01-20",
+        "2011-02-07",
+        "2011-02-28",
+        "2011-03-07",
+        "2011-04-18",
+        "2011-05-30",
+        "2011-10-12",
+        "2011-11-09",
+        "2011-11-24",
+        "2011-12-01",
+        "2012-01-02"
+      ],
+      "observations_per_year": {
+        "2010": 30,
+        "2011": 162,
+        "2012": 102,
+        "2013": 132,
+        "2014": 242,
+        "2015": 240,
+        "2016": 241,
+        "2017": 241,
+        "2018": 240,
+        "2019": 243,
+        "2020": 241,
+        "2021": 241,
+        "2022": 240,
+        "2023": 242,
+        "2024": 242,
+        "2025": 239,
+        "2026": 218
+      },
+      "weekday_counts_0mon": {
+        "0": 696,
+        "1": 716,
+        "2": 712,
+        "3": 707,
+        "4": 705
+      },
+      "zero_return_days": [],
+      "moves_over_threshold": [
+        {
+          "date": "2011-09-26",
+          "return": -0.06137
+        },
+        {
+          "date": "2011-11-09",
+          "return": 0.10503
+        },
+        {
+          "date": "2012-09-06",
+          "return": 0.07551
+        },
+        {
+          "date": "2013-05-06",
+          "return": -0.05877
+        },
+        {
+          "date": "2013-05-20",
+          "return": -0.07429
+        },
+        {
+          "date": "2013-06-06",
+          "return": 0.07239
+        },
+        {
+          "date": "2020-03-13",
+          "return": -0.05181
+        },
+        {
+          "date": "2020-03-24",
+          "return": 0.0512
+        },
+        {
+          "date": "2020-08-12",
+          "return": -0.06221
+        },
+        {
+          "date": "2026-01-29",
+          "return": 0.05902
+        },
+        {
+          "date": "2026-01-30",
+          "return": -0.06414
+        },
+        {
+          "date": "2026-02-02",
+          "return": -0.08731
+        },
+        {
+          "date": "2026-03-23",
+          "return": -0.065
+        },
+        {
+          "date": "2026-03-25",
+          "return": 0.05575
+        }
+      ],
+      "threshold_abs_return": 0.05,
+      "max_rel_error_usd_x_fx_vs_inr_oz": 4.745845798015402e-06,
+      "column_used": "gold_inr_per_troy_oz (= USD spot x INR/USD; international spot in rupees, no import duty/GST/making charges)",
+      "sparse_period_note": "2010-2013 observations are sparse (gaps up to 65 days); the study window (2014 onward) is daily.",
+      "years_with_fewer_than_200_obs": {
+        "2010": 30,
+        "2011": 162,
+        "2012": 102,
+        "2013": 132
+      }
+    },
+    "debt": {
+      "status": "NOT SUPPLIED",
+      "detail": "Only NIFTY-COMPOSITE-G-SEC-INDEX-about.csv (metadata: price history from 2015-10-13, 2515 sessions to 2026-11-26) was supplied. It contains no index levels. No debt series has been created or substituted."
+    },
+    "fund_nav": {
+      "n_rows": 29325,
+      "funds": {
+        "118955": {
+          "scheme_name": "HDFC Flexi Cap Fund - Growth Option - Direct Plan",
+          "n_obs": 3421,
+          "start": "2013-01-01",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 3627,
+          "coverage_vs_business_days": 0.9432,
+          "weekend_rows": 1,
+          "max_gap_days": 6,
+          "n_gaps_over_5_days": 1,
+          "gap_dates_over_5_days": [
+            "2014-10-07"
+          ],
+          "returns_over_8pct": [
+            {
+              "date": "2020-03-12",
+              "return": -0.0986
+            },
+            {
+              "date": "2020-03-23",
+              "return": -0.1208
+            }
+          ],
+          "zero_return_days": 0
+        },
+        "120046": {
+          "scheme_name": "HSBC Flexi Cap Fund - Direct Growth",
+          "n_obs": 3420,
+          "start": "2013-01-02",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 3626,
+          "coverage_vs_business_days": 0.9432,
+          "weekend_rows": 1,
+          "max_gap_days": 6,
+          "n_gaps_over_5_days": 1,
+          "gap_dates_over_5_days": [
+            "2014-10-07"
+          ],
+          "returns_over_8pct": [
+            {
+              "date": "2020-03-12",
+              "return": -0.0804
+            },
+            {
+              "date": "2020-03-23",
+              "return": -0.128
+            },
+            {
+              "date": "2020-04-07",
+              "return": 0.0856
+            }
+          ],
+          "zero_return_days": 0
+        },
+        "120564": {
+          "scheme_name": "Aditya Birla Sun Life Flexi Cap Fund - Growth - Direct Plan",
+          "n_obs": 3420,
+          "start": "2013-01-02",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 3626,
+          "coverage_vs_business_days": 0.9432,
+          "weekend_rows": 1,
+          "max_gap_days": 6,
+          "n_gaps_over_5_days": 1,
+          "gap_dates_over_5_days": [
+            "2014-10-07"
+          ],
+          "returns_over_8pct": [
+            {
+              "date": "2020-03-12",
+              "return": -0.0804
+            },
+            {
+              "date": "2020-03-23",
+              "return": -0.1408
+            },
+            {
+              "date": "2020-04-07",
+              "return": 0.0812
+            }
+          ],
+          "zero_return_days": 0
+        },
+        "120843": {
+          "scheme_name": "quant Flexi Cap Fund - Growth Option-Direct Plan",
+          "n_obs": 3424,
+          "start": "2013-01-07",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 3623,
+          "coverage_vs_business_days": 0.9451,
+          "weekend_rows": 4,
+          "max_gap_days": 6,
+          "n_gaps_over_5_days": 2,
+          "gap_dates_over_5_days": [
+            "2014-10-07",
+            "2015-04-06"
+          ],
+          "returns_over_8pct": [
+            {
+              "date": "2014-05-19",
+              "return": 0.0839
+            },
+            {
+              "date": "2020-03-23",
+              "return": -0.1082
+            },
+            {
+              "date": "2020-04-07",
+              "return": 0.0873
+            }
+          ],
+          "zero_return_days": 1
+        },
+        "122639": {
+          "scheme_name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+          "n_obs": 3321,
+          "start": "2013-05-28",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 3522,
+          "coverage_vs_business_days": 0.9429,
+          "weekend_rows": 1,
+          "max_gap_days": 6,
+          "n_gaps_over_5_days": 1,
+          "gap_dates_over_5_days": [
+            "2014-10-07"
+          ],
+          "returns_over_8pct": [
+            {
+              "date": "2020-03-23",
+              "return": -0.0856
+            }
+          ],
+          "zero_return_days": 2
+        },
+        "129046": {
+          "scheme_name": "Motilal Oswal Flexi cap Fund Direct Plan-Growth Option",
+          "n_obs": 3095,
+          "start": "2014-04-29",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 3282,
+          "coverage_vs_business_days": 0.943,
+          "weekend_rows": 1,
+          "max_gap_days": 6,
+          "n_gaps_over_5_days": 1,
+          "gap_dates_over_5_days": [
+            "2014-10-07"
+          ],
+          "returns_over_8pct": [
+            {
+              "date": "2020-03-12",
+              "return": -0.0826
+            },
+            {
+              "date": "2020-03-23",
+              "return": -0.1382
+            }
+          ],
+          "zero_return_days": 1
+        },
+        "140353": {
+          "scheme_name": "Edelweiss Flexi Cap Fund - Direct Plan - Growth Option",
+          "n_obs": 2466,
+          "start": "2016-11-28",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 2608,
+          "coverage_vs_business_days": 0.9456,
+          "weekend_rows": 3,
+          "max_gap_days": 5,
+          "n_gaps_over_5_days": 0,
+          "gap_dates_over_5_days": [],
+          "returns_over_8pct": [
+            {
+              "date": "2020-03-23",
+              "return": -0.1295
+            }
+          ],
+          "zero_return_days": 8
+        },
+        "144546": {
+          "scheme_name": "Tata Flexi Cap Fund-Direct Plan-Growth",
+          "n_obs": 2020,
+          "start": "2018-09-10",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 2143,
+          "coverage_vs_business_days": 0.9426,
+          "weekend_rows": 1,
+          "max_gap_days": 5,
+          "n_gaps_over_5_days": 0,
+          "gap_dates_over_5_days": [],
+          "returns_over_8pct": [
+            {
+              "date": "2020-03-23",
+              "return": -0.12
+            }
+          ],
+          "zero_return_days": 0
+        },
+        "148404": {
+          "scheme_name": "BANK OF INDIA Flexi Cap Fund Direct Plan -Growth",
+          "n_obs": 1581,
+          "start": "2020-07-01",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 1671,
+          "coverage_vs_business_days": 0.9461,
+          "weekend_rows": 1,
+          "max_gap_days": 5,
+          "n_gaps_over_5_days": 0,
+          "gap_dates_over_5_days": [],
+          "returns_over_8pct": [
+            {
+              "date": "2024-06-04",
+              "return": -0.1039
+            }
+          ],
+          "zero_return_days": 35
+        },
+        "149763": {
+          "scheme_name": "Invesco India Flexi Cap Fund - Direct Plan - Growth",
+          "n_obs": 1175,
+          "start": "2022-02-16",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 1246,
+          "coverage_vs_business_days": 0.943,
+          "weekend_rows": 1,
+          "max_gap_days": 5,
+          "n_gaps_over_5_days": 0,
+          "gap_dates_over_5_days": [],
+          "returns_over_8pct": [],
+          "zero_return_days": 48
+        },
+        "150346": {
+          "scheme_name": "WhiteOak Capital Flexi Cap Fund Direct Plan-Growth",
+          "n_obs": 1060,
+          "start": "2022-08-03",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 1126,
+          "coverage_vs_business_days": 0.9414,
+          "weekend_rows": 1,
+          "max_gap_days": 4,
+          "n_gaps_over_5_days": 0,
+          "gap_dates_over_5_days": [],
+          "returns_over_8pct": [],
+          "zero_return_days": 8
+        },
+        "151379": {
+          "scheme_name": "ITI Flexi Cap Fund- Direct Plan- Growth",
+          "n_obs": 922,
+          "start": "2023-02-22",
+          "end": "2026-11-25",
+          "duplicate_dates": 0,
+          "non_positive_nav": 0,
+          "null_nav": 0,
+          "scheme_name_variants": 1,
+          "expected_business_days": 981,
+          "coverage_vs_business_days": 0.9399,
+          "weekend_rows": 0,
+          "max_gap_days": 4,
+          "n_gaps_over_5_days": 0,
+          "gap_dates_over_5_days": [],
+          "returns_over_8pct": [
+            {
+              "date": "2024-06-04",
+              "return": -0.0833
+            }
+          ],
+          "zero_return_days": 0
+        }
+      }
+    }
+  },
+  "raw_files": {
+    "NIFTY-COMPOSITE-G-SEC-INDEX-about.csv": "c574259efb98882990c12cd3322d6c3fc93d639a42fa533740cc0e5367279d79",
+    "gold-price-history.csv": "56d95304ccf02b02984bb82533c99afcd54b7087484e397472fa2e339a6a33e0",
+    "mfpro_nav_12funds_2026-11-26.csv": "c45dc8ff6cb7e432e7b546c9533a9053db727878c1e660d838f1cec96579d97e",
+    "nifty-50-pe-history.csv": "b6d8757f6ae6860e8915cd12b1070ee4cac5874c811965e02cc1f4feadd432f3",
+    "nifty_2014.csv": "e0cf8762acc927e1938dbb348fb65e3984b83fc8a90749aec5514a5b0f65c0cc",
+    "nifty_2015.csv": "62846eef73ee57957f8f8ed46e7082f90b8a2b103b327312afb381e1420e38a8",
+    "nifty_2016.csv": "1fec9fafc3472885844d28954dde45083cc719e08589faae963cb1ff43cbc1aa",
+    "nifty_2017.csv": "3f559e4b1ced5b90e3b18281b3dc466b011376427a0c62bb27d090102cdffabc",
+    "nifty_2018.csv": "eae9bec5e33b927858ee259c94a2995f8057bfbc231acb1f7424f128b44445c4",
+    "nifty_2019.csv": "b56e8622e0323bcf1615e458f1494b41d288ae4c13fb856931f926591cdf955e",
+    "nifty_2020.csv": "7d75b80cc03388f7d45e96e14232309620041647e93033a9ec18d6f9c69f9a0e",
+    "nifty_2021.csv": "b109b56fd3c53eef614bc7d7b2686e773c9e20c13082def4c1e2cb5c97557740",
+    "nifty_2022.csv": "214d18493c19a37a1467efd6e249ea8b18953b4562554608b313bdf8f58ce1e8",
+    "nifty_2023.csv": "40b6437ac4deecdb15f6f4a569d3182fc15b1dfd8f4fa66709fbf35c19683f27",
+    "nifty_2024.csv": "35062e6bd35baaf12d30c314f87bf56aad8b2b3df053a3fb0546d7b122907b2a"
+  }
+}

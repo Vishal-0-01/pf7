@@ -1,0 +1,95 @@
+{
+ "H1": {
+  "evaluated": false,
+  "verdict": "NOT EVALUATED",
+  "reason": "Historical evaluation NOT run: required dataset(s) missing or invalid: debt."
+ },
+ "H2": {
+  "evaluated": true,
+  "hypothesis": "Optimised equity sleeve volatility < equal-weight sleeve volatility, comparable expected return",
+  "valuation_inputs": {
+   "pe": 21.08,
+   "pb": 3.18,
+   "source": "supplied"
+  },
+  "defensive_parameter_source": {
+   "debt": "assumed_constants",
+   "gold": "historical_daily_data"
+  },
+  "optimised_allocation": {
+   "equity": 0.7255,
+   "debt": 0.2445,
+   "gold": 0.03,
+   "port_vol": 0.0999,
+   "status": "optimal"
+  },
+  "comparable_return_tolerance": 0.01,
+  "exante_in_sample": {
+   "vol_optimised": 0.13724963662692505,
+   "vol_equal_weight": 0.13058050880773045,
+   "return_optimised": 0.19365044236096193,
+   "return_equal_weight": 0.18243388354841997,
+   "return_comparable": false,
+   "verdict": "NOT SUPPORTED"
+  },
+  "optimised_weights": {
+   "Parag Parikh": 0.032725,
+   "Quant": 0.04265,
+   "Motilal Oswal": 0.120893,
+   "HDFC": 0.103745,
+   "Aditya Birla": 0.037248,
+   "ITI": 0.199289,
+   "Tata": 0.03,
+   "Invesco": 0.137769,
+   "Bank of India": 0.151097,
+   "HSBC": 0.03295,
+   "Edelweiss": 0.03,
+   "WhiteOak": 0.081634
+  },
+  "realised_in_sample": {
+   "vol_optimised": 0.13642947099726072,
+   "vol_equal_weight": 0.1298327024112001,
+   "n_obs": 921,
+   "window": [
+    "2023-02-23",
+    "2026-11-25"
+   ],
+   "lower": false
+  },
+  "holdout": {
+   "fit_window": [
+    "2023-02-23",
+    "2025-01-10"
+   ],
+   "test_window": [
+    "2025-01-13",
+    "2026-11-25"
+   ],
+   "n_test_obs": 461,
+   "vol_optimised_test": 0.13865363791945007,
+   "vol_equal_weight_test": 0.13730760167160355,
+   "lower": false,
+   "expected_return_optimised_fit": 0.2244426989675453,
+   "expected_return_equal_fit": 0.22183582323667206
+  },
+  "supplementary_matched_return_min_variance": {
+   "expected_return": 0.18243388354841963,
+   "vol_matched_min_variance": 0.1169509888728074,
+   "vol_equal_weight": 0.13058050880773045,
+   "lower": true,
+   "scope": "in-sample, ex-ante",
+   "holdout": {
+    "vol_matched_min_variance_test": 0.11934860463475024,
+    "vol_equal_weight_test": 0.13730760167160355,
+    "lower": true
+   }
+  },
+  "verdict": "NOT SUPPORTED",
+  "note": "Verdict rests on the in-sample ex-ante comparison; realised in-sample and hold-out evidence are reported alongside and may disagree. The optimiser maximises return, not minimises volatility."
+ },
+ "H3": {
+  "evaluated": false,
+  "verdict": "NOT EVALUATED",
+  "reason": "Historical evaluation NOT run: required dataset(s) missing or invalid: debt."
+ }
+}
